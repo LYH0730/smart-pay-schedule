@@ -15,8 +15,8 @@ export default function DashboardPage() {
   const [selectedYear, setSelectedYear] = useState(currentYear);
   const [selectedMonth, setSelectedMonth] = useState(currentMonth);
   
-  // 🌟 [모델 최적화] 기본 분석 엔진을 Gemini 3 Flash로 설정
-  const [selectedModel, setSelectedModel] = useState<string>('gemini-3-flash-preview');
+  // 🌟 [모델 최적화] 기본 분석 엔진을 가성비가 가장 좋은 Gemini 3.1 Flash-Lite로 설정
+  const [selectedModel, setSelectedModel] = useState<string>('gemini-3.1-flash-lite');
   
   const [isMonthManuallySet, setIsMonthManuallySet] = useState(false);
 
@@ -85,9 +85,8 @@ export default function DashboardPage() {
                 onChange={(e) => setSelectedModel(e.target.value)}
                 className="w-full p-3 bg-slate-50 border-none rounded-xl font-bold text-orange-600 focus:ring-2 focus:ring-orange-400 outline-none"
               >
-                <option value="gemini-3-flash-preview">Gemini 3 Flash</option>
-                <option value="gemini-3-pro-preview">Gemini 3 Pro</option>
-                <option value="gemini-3.1-pro-preview">Gemini 3.1 Pro</option>
+                <option value="gemini-3.1-flash-lite">Gemini 3.1 Flash-Lite</option>
+                <option value="gemini-3.5-flash">Gemini 3.5 Flash</option>
               </select>
             </div>
 
