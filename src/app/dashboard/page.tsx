@@ -86,7 +86,7 @@ export default function DashboardPage() {
                 className="w-full p-3 bg-slate-50 border-none rounded-xl font-bold text-orange-600 focus:ring-2 focus:ring-orange-400 outline-none"
               >
                 <option value="gemini-3.1-flash-lite">Gemini 3.1 Flash-Lite</option>
-                <option value="gemini-3.5-flash">Gemini 3.5 Flash</option>
+                <option value="gemini-3.7-flash">Gemini 3.7 Flash</option>
               </select>
             </div>
 
