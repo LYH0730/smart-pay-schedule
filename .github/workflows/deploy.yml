@@ -66,7 +66,7 @@ jobs:
             
             # PM2 프로세스가 없으면 시작, 있으면 재시작 (zero-downtime 지향)
             pm2 delete smart-pay || true
-            PORT=3000 pm2 start server.js --name "smart-pay"
+            HOSTNAME=127.0.0.1 PORT=3000 pm2 start server.js --name "smart-pay"
             
             pm2 save
             pm2 flush
